@@ -1,0 +1,29 @@
+# Environment variables and secrets
+.env
+*.local
+
+# PlatformIO & microcontroller build artifacts
+Microcontroller/.pio/
+Microcontroller/.vscode/.browse.c_cpp_properties.json
+.pio/
+*.bin
+*.elf
+*.map
+*.hex
+
+# Go build artifacts and vendor
+bin/
+dist/
+*.exe
+*.test
+*.out
+vendor/
+
+# Logs and temporary files
+*.log
+/tmp/pinggy_tunnel.log
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
